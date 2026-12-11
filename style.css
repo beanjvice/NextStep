@@ -1,0 +1,479 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+body {
+    margin: 0;
+    background-color: #F8F5ED;
+    font-family: Arial, sans-serif;
+    color: #292D29;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #304B3C;
+}
+
+h2 {
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+a {
+    color: #304B3C;
+}
+
+img {
+    max-width: 100%;
+}
+
+.clear {
+    clear: both;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    background-color: #F8F5ED;
+    padding: 20px 6%;
+    border-bottom: 1px solid #A8B99F;
+}
+
+.logo {
+    float: left;
+}
+
+.logo a {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 0;
+    color: #657B68;
+}
+
+.nav-links {
+    float: right;
+    padding-top: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #657B68;
+    text-decoration: underline;
+}
+
+.nav-links .active {
+    font-weight: bold;
+    border-bottom: 2px solid #304B3C;
+    padding-bottom: 5px;
+}
+
+
+/* =================================
+   BUTTONS AND SMALL HEADINGS
+================================= */
+
+.button {
+    display: inline-block;
+    background-color: #304B3C;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border: 1px solid #304B3C;
+    font-size: 15px;
+}
+
+.button:hover {
+    background-color: #A8B99F;
+    color: #304B3C;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #657B68;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    padding: 70px 8%;
+}
+
+.hero-text {
+    float: left;
+    width: 46%;
+    padding-top: 35px;
+}
+
+.hero-text h1 {
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero-description {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    float: right;
+    width: 46%;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+
+/* =================================
+   MISSION STATEMENT
+================================= */
+
+.mission {
+    background-color: #304B3C;
+    color: #F8F5ED;
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.mission h2 {
+    color: #F8F5ED;
+    margin-bottom: 10px;
+}
+
+.mission p {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   FEATURED SERVICES
+================================= */
+
+.section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.service-card {
+    float: left;
+    width: 26%;
+    margin: 2%;
+    padding: 20px 1.5%;
+    background-color: #E4EADD;
+    text-align: left;
+}
+
+.service-card h3 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.service-card p {
+    font-size: 15px;
+}
+
+.card-number {
+    color: #657B68;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.service-card a {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.service-card a:hover {
+    color: #657B68;
+}
+
+
+/* =================================
+   HOW IT WORKS
+================================= */
+
+.how-it-works {
+    background-color: #EFEEE4;
+}
+
+.steps {
+    padding-left: 30px;
+    text-align: left;
+}
+
+.steps li {
+    float: left;
+    width: 28%;
+    margin: 2%;
+}
+
+.steps h3 {
+    font-size: 25px;
+}
+
+
+/* =================================
+   CALL TO ACTION
+================================= */
+
+.call-to-action {
+    background-color: #E8D7C4;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   INNER PAGE HEADINGS
+================================= */
+
+.page-heading {
+    background-color: #E4EADD;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.page-heading h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.content {
+    width: 84%;
+    margin: 50px auto;
+}
+
+.content h2 {
+    font-size: 32px;
+}
+
+
+/* =================================
+   SERVICES PAGE
+================================= */
+
+.service-detail {
+    padding: 25px 0;
+    border-bottom: 1px solid #A8B99F;
+}
+
+.service-detail h3 {
+    font-size: 26px;
+}
+
+.price {
+    font-weight: bold;
+    color: #304B3C;
+}
+
+.service-picture {
+    float: right;
+    width: 35%;
+    margin-left: 5%;
+}
+
+.service-description {
+    float: left;
+    width: 60%;
+}
+
+
+/* =================================
+   SERVICE COMPARISON TABLE
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background-color: white;
+}
+
+caption {
+    padding: 15px;
+    font-weight: bold;
+}
+
+th {
+    background-color: #304B3C;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #A8B99F;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    background-color: #F8F5ED;
+}
+
+
+/* =================================
+   FORMS
+================================= */
+
+.form-container {
+    background-color: #E4EADD;
+    padding: 35px;
+    max-width: 700px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.field-label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.text-input, textarea {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #A8B99F;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+fieldset {
+    border: 1px solid #A8B99F;
+    margin-top: 25px;
+    padding: 20px;
+}
+
+legend {
+    color: #304B3C;
+    font-weight: bold;
+}
+
+.option {
+    display: block;
+    margin: 12px 0;
+}
+
+.form-button {
+    background-color: #304B3C;
+    color: white;
+    padding: 12px 22px;
+    border: 1px solid #304B3C;
+    margin-top: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-button:hover {
+    background-color: #A8B99F;
+    color: #304B3C;
+}
+
+.form-note {
+    font-size: 13px;
+}
+
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-text {
+    float: left;
+    width: 55%;
+}
+
+.about-image {
+    float: right;
+    width: 38%;
+}
+
+.about-image img {
+    width: 100%;
+}
+
+.values {
+    background-color: #E4EADD;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+.values li {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   CONTACT PAGE
+================================= */
+
+.contact-info {
+    background-color: #E4EADD;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.map {
+    margin-top: 30px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background-color: #304B3C;
+    color: #F8F5ED;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.footer h3 {
+    color: #F8F5ED;
+    font-size: 30px;
+    margin: 0;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 8px 0;
+}
