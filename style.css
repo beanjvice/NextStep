@@ -1,8 +1,5 @@
 
-/* =================================
-   GENERAL STYLING
-================================= */
-
+/*general*/
 body {
     margin: 0;
     background-color: #F8F5ED;
@@ -44,9 +41,7 @@ img {
 }
 
 
-/* =================================
-   NAVIGATION BAR
-================================= */
+/*nav bar*/
 
 .navbar {
     padding: 22px 8%;
@@ -107,9 +102,7 @@ img {
 }
 
 
-/* =================================
-   BUTTONS
-================================= */
+/*buttons*/
 
 .button {
     display: inline-block;
@@ -128,9 +121,7 @@ img {
 }
 
 
-/* =================================
-   HOME PAGE - HERO SECTION
-================================= */
+/*hero section*/
 
 .hero {
     padding: 55px 8%;
@@ -193,9 +184,7 @@ img {
 }
 
 
-/* =================================
-   SERVICE BANNER
-================================= */
+/*banner*/
 
 .service-banner {
     background-color: #304B3C;
@@ -207,9 +196,7 @@ img {
 }
 
 
-/* =================================
-   MISSION STATEMENT
-================================= */
+/*mission statement*/
 
 .mission {
     background-color: #E4EADD;
@@ -229,9 +216,7 @@ img {
 }
 
 
-/* =================================
-   FEATURED SERVICES
-================================= */
+/*featured*/
 
 .section {
     padding: 75px 8%;
@@ -297,9 +282,7 @@ img {
 }
 
 
-/* =================================
-   HOW IT WORKS
-================================= */
+/*how it works*/
 
 .how-it-works {
     background-color: #E4EADD;
@@ -342,9 +325,7 @@ img {
 }
 
 
-/* =================================
-   CALL TO ACTION
-================================= */
+/*call to action*/
 
 .call-to-action {
     background-color: #E8D7C4;
@@ -368,9 +349,7 @@ img {
 }
 
 
-/* =================================
-   INNER PAGE HEADINGS
-================================= */
+/*inner page headings*/
 
 .page-heading {
     background-color: #E4EADD;
@@ -398,10 +377,7 @@ img {
     font-size: 34px;
 }
 
-
-/* =================================
-   SERVICES PAGE
-================================= */
+/*services*/
 
 .service-detail {
     background-color: #E9E9DE;
@@ -446,9 +422,7 @@ img {
 }
 
 
-/* =================================
-   SERVICE COMPARISON TABLE
-================================= */
+/*table*/
 
 .comparison {
     margin-top: 65px;
@@ -482,9 +456,7 @@ td {
 }
 
 
-/* =================================
-   DEMONSTRATION FORMS
-================================= */
+/*form*/
 
 .form-container {
     background-color: #E4EADD;
@@ -557,9 +529,7 @@ legend {
 }
 
 
-/* =================================
-   ABOUT PAGE
-================================= */
+/*about*/
 
 .about-text {
     float: left;
@@ -589,9 +559,7 @@ legend {
 }
 
 
-/* =================================
-   CONTACT PAGE
-================================= */
+/*contact*/
 
 .contact-info {
     background-color: #EDDECE;
@@ -611,9 +579,7 @@ legend {
 }
 
 
-/* =================================
-   SHARED FOOTER
-================================= */
+/*footer*/
 
 .footer {
     background-color: #304B3C;
@@ -677,10 +643,7 @@ legend {
 }
 
 
-/* =================================
-   OPTIONAL MOBILE STYLING
-   Remove if not covered in class
-================================= */
+/*mobile*/
 
 @media screen and (max-width: 800px) {
 
