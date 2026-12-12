@@ -3,6 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>NextStep | Contact</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,6 +12,7 @@
 
     <!-- Navigation Bar -->
     <div class="navbar">
+
         <div class="logo">
             <a href="index.html">nextstep.</a>
             <p>STUDENT CAREER STUDIO</p>
@@ -20,22 +22,27 @@
             <a href="index.html">Home</a>
             <a href="order.html">Services</a>
             <a href="about.html">About</a>
-            <a class="active" href="contact.html">Contact</a>
+            <a class="nav-contact active"
+               href="contact.html">Contact ↗</a>
         </div>
 
         <div class="clear"></div>
+
     </div>
 
 
     <!-- Page Heading -->
     <div class="page-heading">
-        <p class="eyebrow">LET'S CONNECT</p>
-        <h1>We're here for you.</h1>
+
+        <p class="eyebrow">03 / LET'S CONNECT</p>
+
+        <h1>We're here <i>for you.</i></h1>
 
         <p>
             Have a question or need help figuring
             out your next step?
         </p>
+
     </div>
 
 
@@ -43,7 +50,10 @@
     <div class="content">
 
         <div class="contact-info">
-            <h2>Get in touch</h2>
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>Let's start a conversation.</h2>
 
             <p>
                 Have questions about our services?
@@ -57,98 +67,158 @@
 
             <p>
                 <strong>Proposed business hours:</strong>
-                Monday - Friday, 10 AM - 5 PM
+                Monday – Friday, 10 AM – 5 PM
             </p>
 
             <p>
                 <strong>Appointment options:</strong>
                 Virtual and in-person
             </p>
+
         </div>
 
 
         <!-- Contact Form -->
         <div class="form-container">
 
-            <h2>Send us a message</h2>
+            <p class="eyebrow">SAY HELLO</p>
+
+            <h2>Send us a message.</h2>
 
             <form>
 
+                <!-- Name Field -->
                 <label class="field-label" for="name">
                     Full Name
                 </label>
 
-                <input class="text-input" type="text"
-                       id="name" name="name">
+                <input class="text-input"
+                       id="name"
+                       type="text">
 
 
+                <!-- Email Field -->
                 <label class="field-label" for="email">
                     Email Address
                 </label>
 
-                <input class="text-input" type="text"
-                       id="email" name="email">
+                <input class="text-input"
+                       id="email"
+                       type="text">
 
 
+                <!-- Subject Field -->
                 <label class="field-label" for="subject">
                     Subject
                 </label>
 
-                <input class="text-input" type="text"
-                       id="subject" name="subject">
+                <input class="text-input"
+                       id="subject"
+                       type="text">
 
 
+                <!-- Message Field -->
                 <label class="field-label" for="message">
                     Your Message
                 </label>
 
-                <textarea id="message" name="message"
-                          rows="6" cols="30"></textarea>
+                <textarea id="message"
+                          rows="6"
+                          cols="30"></textarea>
 
-                <br>
 
-                <input class="form-button" type="button"
-                       value="Send Message" disabled>
-
-                <input class="form-button" type="reset"
-                       value="Clear Form">
-
+                <!-- Demonstration Notice -->
                 <p class="form-note">
-                    This form is part of an educational
-                    demonstration. Messages are not
-                    collected or transmitted.
+                    Educational demonstration only.
+                    No information is collected or transmitted.
+                    Please use sample information.
                 </p>
 
+
+                <!-- Form Buttons -->
+                <input class="form-button"
+                       type="button"
+                       value="Send Message"
+                       disabled>
+
+                <input class="form-button reset-button"
+                       type="reset"
+                       value="Clear Form">
+
             </form>
+
         </div>
 
 
         <!-- Google Maps -->
         <div class="map">
 
-            <h2>Our proposed location</h2>
+            <p class="eyebrow">FIND US</p>
+
+            <h2>Our proposed location.</h2>
 
             <p>
                 Downtown Brooklyn, New York.
                 This map represents an illustrative
-                location for our business concept.
+                location for our fictional business concept.
             </p>
 
             <iframe
-                src="https://maps.google.com/maps?q=Downtown%20Brooklyn%20New%20York&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Downtown%20Brooklyn%20New%20York&amp;z=14&amp;output=embed"
                 title="Map of Downtown Brooklyn">
             </iframe>
 
         </div>
+
     </div>
 
 
     <!-- Footer -->
     <div class="footer">
-        <h3>nextstep.</h3>
-        <p>Small steps. Big futures.</p>
-        <p>&copy; 2026 NextStep Student Career Studio</p>
-        <p>Educational demonstration website.</p>
+
+        <div class="footer-brand">
+
+            <h3>nextstep.</h3>
+
+            <p>Small steps. Big futures.</p>
+
+            <p>
+                Helping students take their next step
+                with confidence.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h4>Explore</h4>
+
+            <a href="index.html">Home</a>
+            <a href="order.html">Services</a>
+            <a href="about.html">About us</a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h4>Connect</h4>
+
+            <a href="contact.html">Contact us</a>
+            <a href="order.html#booking">Request a session</a>
+
+            <p>Brooklyn, NY (proposed location)</p>
+
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 NextStep Student Career Studio</p>
+            <p>Educational demonstration website.</p>
+
+        </div>
+
     </div>
 
 </body>

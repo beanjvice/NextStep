@@ -36,14 +36,20 @@ img {
     clear: both;
 }
 
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #526952;
+}
+
 
 /* =================================
    NAVIGATION BAR
 ================================= */
 
 .navbar {
-    background-color: #F8F5ED;
-    padding: 20px 6%;
+    padding: 22px 8%;
     border-bottom: 1px solid #A8B99F;
 }
 
@@ -62,22 +68,22 @@ img {
     font-size: 10px;
     letter-spacing: 2px;
     margin: 0;
-    color: #657B68;
+    color: #526952;
 }
 
 .nav-links {
     float: right;
-    padding-top: 20px;
+    padding-top: 16px;
 }
 
 .nav-links a {
     text-decoration: none;
-    margin-left: 25px;
+    margin-left: 30px;
     font-size: 15px;
+    display: inline-block;
 }
 
 .nav-links a:hover {
-    color: #657B68;
     text-decoration: underline;
 }
 
@@ -87,18 +93,32 @@ img {
     padding-bottom: 5px;
 }
 
+.nav-links .nav-contact {
+    border: 1px solid #304B3C;
+    border-radius: 30px;
+    padding: 12px 22px;
+}
+
+.nav-links .nav-contact:hover,
+.nav-links .nav-contact.active {
+    background-color: #304B3C;
+    color: #F8F5ED;
+    text-decoration: none;
+}
+
 
 /* =================================
-   BUTTONS AND SMALL HEADINGS
+   BUTTONS
 ================================= */
 
 .button {
     display: inline-block;
     background-color: #304B3C;
     color: white;
-    padding: 15px 25px;
+    padding: 16px 28px;
     text-decoration: none;
     border: 1px solid #304B3C;
+    border-radius: 30px;
     font-size: 15px;
 }
 
@@ -107,46 +127,83 @@ img {
     color: #304B3C;
 }
 
-.eyebrow {
-    font-size: 12px;
-    letter-spacing: 2px;
-    font-weight: bold;
-    color: #657B68;
-}
-
 
 /* =================================
-   HERO SECTION
+   HOME PAGE - HERO SECTION
 ================================= */
 
 .hero {
-    padding: 70px 8%;
+    padding: 55px 8%;
+    max-width: 1350px;
+    margin: 0 auto;
 }
 
 .hero-text {
     float: left;
     width: 46%;
-    padding-top: 35px;
+    padding-top: 65px;
 }
 
 .hero-text h1 {
     margin: 20px 0;
     line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.hero h1 i,
+.page-heading h1 i {
+    color: #526952;
+    font-weight: normal;
 }
 
 .hero-description {
-    font-size: 18px;
+    max-width: 480px;
+    font-size: 19px;
+    line-height: 1.8;
     margin-bottom: 30px;
 }
 
 .hero-image {
     float: right;
-    width: 46%;
+    width: 44%;
 }
 
 .hero-image img {
     width: 100%;
+    height: 440px;
+    object-fit: cover;
     display: block;
+    border-radius: 20px;
+}
+
+.hero-note,
+.image-caption {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    color: #526952;
+}
+
+.hero-note {
+    margin-top: 30px;
+}
+
+.image-caption {
+    text-align: center;
+}
+
+
+/* =================================
+   SERVICE BANNER
+================================= */
+
+.service-banner {
+    background-color: #304B3C;
+    color: #F8F5ED;
+    text-align: center;
+    padding: 20px 5%;
+    font-size: 12px;
+    letter-spacing: 3px;
 }
 
 
@@ -155,19 +212,20 @@ img {
 ================================= */
 
 .mission {
-    background-color: #304B3C;
-    color: #F8F5ED;
+    background-color: #E4EADD;
+    color: #304B3C;
+    padding: 45px 8%;
     text-align: center;
-    padding: 50px 8%;
 }
 
 .mission h2 {
-    color: #F8F5ED;
+    font-weight: normal;
     margin-bottom: 10px;
 }
 
 .mission p {
-    margin-bottom: 0;
+    max-width: 780px;
+    margin: 0 auto;
 }
 
 
@@ -176,42 +234,66 @@ img {
 ================================= */
 
 .section {
-    padding: 60px 8%;
+    padding: 75px 8%;
     text-align: center;
+}
+
+.section-description {
+    color: #526952;
+    margin-bottom: 30px;
 }
 
 .service-card {
     float: left;
     width: 26%;
-    margin: 2%;
-    padding: 20px 1.5%;
-    background-color: #E4EADD;
+    margin: 1.5%;
+    padding: 28px 2%;
+    min-height: 270px;
+    border-radius: 16px;
     text-align: left;
 }
 
-.service-card h3 {
-    font-size: 24px;
-    margin-top: 10px;
+.resume-card {
+    background-color: #E1E7D8;
+}
+
+.interview-card {
+    background-color: #EDDECE;
+}
+
+.portfolio-card {
+    background-color: #E9E9DE;
 }
 
 .service-card p {
     font-size: 15px;
 }
 
-.card-number {
-    color: #657B68;
+.service-card .card-number {
     font-family: Georgia, serif;
-    font-size: 24px;
-    font-weight: bold;
+    color: #526952;
+    font-size: 42px;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+
+.service-card h3 {
+    font-size: 25px;
+    margin-top: 10px;
 }
 
 .service-card a {
-    font-weight: bold;
+    display: block;
+    border-top: 1px solid #A8B99F;
+    padding-top: 18px;
+    margin-top: 25px;
+    text-decoration: none;
     font-size: 14px;
+    font-weight: bold;
 }
 
 .service-card a:hover {
-    color: #657B68;
+    text-decoration: underline;
 }
 
 
@@ -220,22 +302,43 @@ img {
 ================================= */
 
 .how-it-works {
-    background-color: #EFEEE4;
+    background-color: #E4EADD;
 }
 
 .steps {
-    padding-left: 30px;
-    text-align: left;
+    list-style-type: none;
+    padding: 0;
+    margin-top: 45px;
+    text-align: center;
 }
 
 .steps li {
     float: left;
-    width: 28%;
+    width: 29%;
     margin: 2%;
 }
 
+.step-number {
+    display: inline-block;
+    width: 75px;
+    height: 75px;
+    line-height: 75px;
+    border: 1px solid #657B68;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 32px;
+    color: #304B3C;
+}
+
 .steps h3 {
-    font-size: 25px;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.steps p {
+    max-width: 270px;
+    margin: 0 auto;
 }
 
 
@@ -245,12 +348,23 @@ img {
 
 .call-to-action {
     background-color: #E8D7C4;
-    padding: 60px 8%;
+    padding: 80px 8%;
     text-align: center;
 }
 
+.call-to-action h2 {
+    font-size: 48px;
+    font-style: italic;
+    font-weight: normal;
+}
+
 .call-to-action p {
+    font-size: 17px;
     margin-bottom: 25px;
+}
+
+.call-to-action .eyebrow {
+    font-size: 12px;
 }
 
 
@@ -260,7 +374,7 @@ img {
 
 .page-heading {
     background-color: #E4EADD;
-    padding: 55px 8%;
+    padding: 65px 8%;
     text-align: center;
 }
 
@@ -269,13 +383,19 @@ img {
     margin: 10px 0;
 }
 
+.page-heading p {
+    max-width: 650px;
+    margin: 15px auto 25px;
+}
+
 .content {
     width: 84%;
-    margin: 50px auto;
+    max-width: 1100px;
+    margin: 55px auto;
 }
 
 .content h2 {
-    font-size: 32px;
+    font-size: 34px;
 }
 
 
@@ -284,17 +404,24 @@ img {
 ================================= */
 
 .service-detail {
-    padding: 25px 0;
-    border-bottom: 1px solid #A8B99F;
+    background-color: #E9E9DE;
+    border-radius: 16px;
+    padding: 30px 4%;
+    margin: 24px 0;
 }
 
 .service-detail h3 {
-    font-size: 26px;
+    font-size: 30px;
+    margin: 10px 0;
 }
 
-.price {
+.service-detail li {
+    line-height: 1.8;
+}
+
+.service-detail a {
+    font-size: 14px;
     font-weight: bold;
-    color: #304B3C;
 }
 
 .service-picture {
@@ -303,9 +430,19 @@ img {
     margin-left: 5%;
 }
 
+.service-picture img {
+    width: 100%;
+    border-radius: 12px;
+}
+
 .service-description {
     float: left;
     width: 60%;
+}
+
+.price {
+    font-weight: bold;
+    color: #304B3C;
 }
 
 
@@ -313,10 +450,14 @@ img {
    SERVICE COMPARISON TABLE
 ================================= */
 
+.comparison {
+    margin-top: 65px;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
-    margin: 30px 0;
+    margin: 25px 0;
     background-color: white;
 }
 
@@ -342,15 +483,16 @@ td {
 
 
 /* =================================
-   FORMS
+   DEMONSTRATION FORMS
 ================================= */
 
 .form-container {
     background-color: #E4EADD;
     padding: 35px;
     max-width: 700px;
-    margin: 30px auto;
+    margin: 55px auto;
     text-align: left;
+    border-radius: 16px;
 }
 
 .field-label {
@@ -364,6 +506,7 @@ td {
     width: 90%;
     padding: 12px;
     border: 1px solid #A8B99F;
+    border-radius: 6px;
     background-color: white;
     font-family: Arial, sans-serif;
     font-size: 15px;
@@ -390,7 +533,8 @@ legend {
     color: white;
     padding: 12px 22px;
     border: 1px solid #304B3C;
-    margin-top: 20px;
+    border-radius: 30px;
+    margin-top: 10px;
     font-size: 15px;
     cursor: pointer;
 }
@@ -400,8 +544,16 @@ legend {
     color: #304B3C;
 }
 
+.form-button:disabled {
+    background-color: #D0D8CB;
+    color: #526952;
+    border-color: #A8B99F;
+    cursor: default;
+}
+
 .form-note {
     font-size: 13px;
+    color: #526952;
 }
 
 
@@ -421,12 +573,14 @@ legend {
 
 .about-image img {
     width: 100%;
+    border-radius: 16px;
 }
 
 .values {
     background-color: #E4EADD;
     padding: 30px;
     margin-top: 40px;
+    border-radius: 16px;
 }
 
 .values li {
@@ -440,9 +594,10 @@ legend {
 ================================= */
 
 .contact-info {
-    background-color: #E4EADD;
+    background-color: #EDDECE;
     padding: 30px;
     margin-bottom: 30px;
+    border-radius: 16px;
 }
 
 .map {
@@ -457,23 +612,131 @@ legend {
 
 
 /* =================================
-   FOOTER
+   SHARED FOOTER
 ================================= */
 
 .footer {
     background-color: #304B3C;
     color: #F8F5ED;
-    padding: 35px 8%;
-    text-align: center;
+    padding: 50px 8% 25px;
 }
 
 .footer h3 {
     color: #F8F5ED;
-    font-size: 30px;
+    font-size: 42px;
     margin: 0;
 }
 
 .footer p {
-    font-size: 13px;
+    font-size: 14px;
     margin: 8px 0;
+}
+
+.footer-brand {
+    float: left;
+    width: 46%;
+}
+
+.footer-brand p {
+    max-width: 320px;
+}
+
+.footer-links {
+    float: left;
+    width: 25%;
+    margin-left: 2%;
+}
+
+.footer-links h4 {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.footer-links a {
+    display: block;
+    color: #E4EADD;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #657B68;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #E4EADD;
+}
+
+
+/* =================================
+   OPTIONAL MOBILE STYLING
+   Remove if not covered in class
+================================= */
+
+@media screen and (max-width: 800px) {
+
+    .logo,
+    .nav-links,
+    .hero-text,
+    .hero-image,
+    .service-card,
+    .steps li,
+    .service-description,
+    .service-picture,
+    .about-text,
+    .about-image,
+    .footer-brand,
+    .footer-links {
+        float: none;
+        width: auto;
+        margin: 0 0 22px;
+    }
+
+    .nav-links a {
+        margin: 5px 12px 5px 0;
+    }
+
+    .hero-text {
+        padding-top: 0;
+    }
+
+    .hero .hero-text h1 {
+        font-size: 44px;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+    .service-card {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .page-heading h1,
+    .call-to-action h2 {
+        font-size: 36px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    .text-input, textarea {
+        width: 85%;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
 }
